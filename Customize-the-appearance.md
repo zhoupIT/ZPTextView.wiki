@@ -20,9 +20,9 @@
 	•	FSCalendarDelegateAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-c9139c7847ccfd85.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ##Other properties
-```
-    // 1.0=circle，0.0=square，0.0-1.0=angle
-    @property (assign, nonatomic) CGFloat borderRadius;
+```objc
+// 1.0=circle，0.0=square，0.0-1.0=angle
+@property (assign, nonatomic) CGFloat borderRadius;
 ```
 ###Example:
 ```
@@ -31,7 +31,7 @@ calendar.appearance.borderRadius = 0; // set the square cell
 `Or the way to achieve FSCalendarDelegateAppearance-calendar:appearance:borderRadiusForDate`
 ###Result：
 ![](http://upload-images.jianshu.io/upload_images/1940172-1d0782c1350895dd.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
-```objective-c
+```objc
 @property (assign, nonatomic) FSCalendarCaseOptions caseOptions;
 // delimit typedef NS_OPTIONS(NSUInteger, FSCalendarCaseOptions) {
     // month text
@@ -45,28 +45,31 @@ calendar.appearance.borderRadius = 0; // set the square cell
 ```
 ###Example：
 ![](http://upload-images.jianshu.io/upload_images/1940172-cd47cad0da93fbad.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
-```
+```objc
 calendar.appearance.caseOptions = FSCalendarCaseOptionsHeaderUsesUpperCase | FSCalendarCaseOptionsWeekdayUsesUpperCase;
 ```
 ###Result：
 ![](http://upload-images.jianshu.io/upload_images/1940172-cd47cad0da93fbad.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
+```objc
 @property (strong, nonatomic) NSString *headerDateFormat;
+```
 ####Represent the format of the month displayed.
 ###Example：
-```
+```objc
 calendar.appearance.headerDateFormat = @"yyyy年MM月"；
 ```
 ###Result：
 ![](http://upload-images.jianshu.io/upload_images/1940172-0bc28371c88f80cc.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
-```objective-c
+```objc
 /**
  * The alpha value of month label staying on the fringes.
- */@property (assign, nonatomic) CGFloat  headerMinimumDissolvedAlpha;
+ */
+@property (assign, nonatomic) CGFloat  headerMinimumDissolvedAlpha;
 This property controls the transparency of the ‘Last month’ and ‘Next month’ tags at rest.
 ```
 ###Example:
 ![](http://upload-images.jianshu.io/upload_images/1940172-24ead6a6ca3e0842.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
-```
+```objc
 calendar.appearance.headerMinimumDissolvedAlpha = 0;
 ```
 ###Result:

@@ -1,14 +1,20 @@
-#FSCalendar provides two ways to customize the appearance,respectively:
-	FSCalendarAppearance：used to customization of global appearance properties.
-	FSCalendarDelegateAppearance：customization for a day’s appearance properties.
-##Appearance classification
+#Customize the appearance
+## FSCalendar provides two ways to customize the appearance,respectively:
+	• FSCalendarAppearance：used to customization of global appearance properties.
+	• FSCalendarDelegateAppearance：customization for a day’s appearance properties.
+- [Appearance classification【Appearance classification】](#Appearance classification)
+- [Text color【Text color】](#Text color)
+1.[Appearance classification【Appearance classification】](#Appearance classification)
+1.[Appearance classification【Appearance classification】](#Appearance classification)
+## <a id="Appearance classification"></a>Appearance classification
 	•	text color
 	•	Background,frame,event dots
 	•	other
 ##Text color
 	•	FSCalendarAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-48542e375491101a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-	•	FSCalendarDelegateAppearance
+
+	• FSCalendarDelegateAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-eb3fbbf74af7c75e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ##Text
 ![](http://upload-images.jianshu.io/upload_images/1940172-114843e416a689f7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -17,7 +23,8 @@
 ##Background,frame,event bots
 	•	FSCalendarAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-137d68e6bf6e3000.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-	•	FSCalendarDelegateAppearance
+
+	• FSCalendarDelegateAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-c9139c7847ccfd85.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ##Other properties
 ```objc
@@ -51,9 +58,12 @@ calendar.appearance.caseOptions = FSCalendarCaseOptionsHeaderUsesUpperCase | FSC
 ###Result：
 ![](http://upload-images.jianshu.io/upload_images/1940172-cd47cad0da93fbad.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
 ```objc
+/**
+* Represent the format of the month displayed.
+*/
 @property (strong, nonatomic) NSString *headerDateFormat;
 ```
-####Represent the format of the month displayed.
+
 ###Example：
 ```objc
 calendar.appearance.headerDateFormat = @"yyyy年MM月"；
@@ -62,10 +72,10 @@ calendar.appearance.headerDateFormat = @"yyyy年MM月"；
 ![](http://upload-images.jianshu.io/upload_images/1940172-0bc28371c88f80cc.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
 ```objc
 /**
- * The alpha value of month label staying on the fringes.
+ * The alpha value of month label staying on the fringes.This property controls the transparency of the ‘Last       month’ and ‘Next month’ tags at rest.
  */
 @property (assign, nonatomic) CGFloat  headerMinimumDissolvedAlpha;
-This property controls the transparency of the ‘Last month’ and ‘Next month’ tags at rest.
+
 ```
 ###Example:
 ![](http://upload-images.jianshu.io/upload_images/1940172-24ead6a6ca3e0842.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)

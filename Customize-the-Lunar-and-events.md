@@ -67,7 +67,7 @@ Here eventList variable is the start date to end date startDate endDate all the 
 In the system calendar of the emulator environment, there is no subscription event such as lunar, holiday, etc. Please run it under the real machine.
 
 ## <a name="Display"></a>3.The Lunar script, the event displayed to the FSCalendar
-Basic UI building please refer to the first `Hello World`.
+Basic UI building please refer to the first `Customize the appearance`.
 
 	•	to achieve `-calendar: subtitleForDate`:
 ### <a name="Set the subtitle for the corresponding date"></a>Set the subtitle for the corresponding date, the return value can be any NSString object.

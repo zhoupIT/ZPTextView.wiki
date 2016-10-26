@@ -1,4 +1,6 @@
-###Introduction Of Use FSCalendar
+###[Introduction Of Use FSCalendar](#markdown-pane)
+
+## <a name="markdown-pane"></a>
 
 ####FSCalendar is an open source iOS calendar control, supporting the transverse and longitudinal sliding mode, full screen mode, with the title, events, setting, and other functions.The following is a screenshot of the project:
 
@@ -34,14 +36,14 @@ Of course if you want to have a look at the effect before installation, CocoaPod
 
  	pod try FSCalendar
  	
-####2. 手动安装
+####2. Manual installation
 It is simple to install method Manually, click on the Download in the Zip, then FSCalendar folder in your project, make sure the Copy items if men can be selected
 ![点击download.png](http://upload-images.jianshu.io/upload_images/1940172-86369e276fcccb75.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![选中Copy items if needed.png](http://upload-images.jianshu.io/upload_images/1940172-fce046e3fb4abf7e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 Then you can use FSCalendar in the project.
 
-* 还有一种安装方式是通过Carthage，但是貌似用的人比较少，就不再赘述了。如果你的项目中用到了，就在Cartfile中添加:
+* There is also a way to install through Carthage, but seemingly fewer people, not repeat them. If you use the project, in the Cartfile to add:
   	 
     github "WenchaoD/FSCalendar"
     

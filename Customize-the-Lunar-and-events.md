@@ -7,7 +7,7 @@
 	- [Set the subtitle for the corresponding date](#Set the subtitle for the corresponding date)
 	- [To customize the date text](#To customize the date text)
 	- [Add event dots](#Add event dots)
-- [FeedBack or Contact](#FeedBack or Contact)
+- [FeedBack or Contact](#FeedBack)
 	
 	
 ## <a name="Lunar"></a>1.The lunar calendar provider NSCalendar
@@ -35,7 +35,7 @@ NSString *lunarDayString = self.lunarChars[day-1];
 ```
 LunarDayString variable is the current corresponding lunar string, such as the first day, second day, thirty and so on.
 
-## <a name ="EventKit"></a>2.EventKit, provider of events, solar terms and holidays
+## <a name="EventKit"></a>2.EventKit, provider of events, solar terms and holidays
 EventKit can be read through the system calendar built-in events, the need for calendar privileges, but to avoid the search and the introduction of three lunar frame of trouble.
 
 ```objc
@@ -66,11 +66,11 @@ Here eventList variable is the start date to end date startDate endDate all the 
 
 In the system calendar of the emulator environment, there is no subscription event such as lunar, holiday, etc. Please run it under the real machine.
 
-## <a id="Display"></a>3.The Lunar script, the event displayed to the FSCalendar
+## <a name="Display"></a>3.The Lunar script, the event displayed to the FSCalendar
 Basic UI building please refer to the first `Hello World`.
 
 	•	to achieve `-calendar: subtitleForDate`:
-### <a name ="Set the subtitle for the corresponding date"></a>Set the subtitle for the corresponding date, the return value can be any NSString object.
+### <a name="Set the subtitle for the corresponding date"></a>Set the subtitle for the corresponding date, the return value can be any NSString object.
 	
 ```objc
 - (NSString *)calendar:(FSCalendar *)calendar subtitleForDate:(NSDate *)date
@@ -134,6 +134,6 @@ self.gregorianCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifier
 Using `[calendar reloadData]` causes all data sources and styles to be reloaded for asynchronous loading.
 ```
 ---
-## <a name="FeedBack or Contact"></a>FeedBack or Contact
+## <a name="FeedBack"></a>FeedBack or Contact
 * weibo:[@WenChaoD](http://weibo.com/WenchaoD)
 * Twitter:[@WenChaoD](https://twitter.com/WenchaoD)

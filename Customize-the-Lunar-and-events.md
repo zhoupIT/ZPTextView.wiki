@@ -4,9 +4,9 @@
 - [1.The lunar calendar provider NSCalendar](#Lunar)
 - [2.EventKit, provider of events, solar terms and holidays](#EventKit)
 - [3.The Lunar script, the event displayed to the FSCalendar](#Display)
-- [Other properties](#Other properties)
-	- [Example](#Example)
-	- [Result](#Result)
+	- [Set the subtitle for the corresponding date](#Example)
+        - [To customize the date text](#Result)
+	- [Add event dots](#Result)
 - [FeedBack or Contact](#FeedBack or Contact)
 	
 	

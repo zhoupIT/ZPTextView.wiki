@@ -18,7 +18,7 @@
 ```objc
 self.chineseCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifierChinese];
 ```
-The most commonly used public identifier is NSCalendarIdentifierGregorian, where NSCalendarIdentifierChinese is used to represent the lunar calendar.
+The most commonly used public identifier is `NSCalendarIdentifierGregorian`, where `NSCalendarIdentifierChinese` is used to represent the lunar calendar.
 
 	• The method of obtaining the lunar date
 ```objc
@@ -67,9 +67,9 @@ Here eventList variable is the start date to end date startDate endDate all the 
 In the system calendar of the emulator environment, there is no subscription event such as lunar, holiday, etc. Please run it under the real machine.
 
 ## <a id="Display"></a>3.The Lunar script, the event displayed to the FSCalendar
-Basic UI building please refer to the first Hello World.
+Basic UI building please refer to the first `Hello World`.
 
-	•	to achieve -calendar: subtitleForDate:
+	•	to achieve `-calendar: subtitleForDate`:
 ### <a id="Set the subtitle for the corresponding date"></a>Set the subtitle for the corresponding date, the return value can be any NSString object.
 	
 ```objc
@@ -94,7 +94,7 @@ Basic UI building please refer to the first Hello World.
 ####Result:
 ![](http://upload-images.jianshu.io/upload_images/1940172-222635b88cbdace0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/300)
 
-### <a id="To customize the date text"></a>To customize the date text, implement -calendar: titleForDate:. For example let the text of the day show today.
+### <a id="To customize the date text"></a>To customize the date text, implement `-calendar: titleForDate:`. For example let the text of the day show today.
 ```objc
 @property (strong, nonatomic) NSCalendar * gregorianCalendar;
 ```
@@ -115,7 +115,7 @@ self.gregorianCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifier
 
 
 
-### <a id="Add event dots"></a>Add event dots, to achieve  -calendar: numberOfEventsForDate:
+### <a id="Add event dots"></a>Add event dots, to achieve  `-calendar: numberOfEventsForDate`:
 	
 ```objc
 - (NSInteger)calendar:(FSCalendar *)calendar numberOfEventsForDate:(NSDate *)date
@@ -131,7 +131,7 @@ self.gregorianCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifier
 ####Result:
 ![](http://upload-images.jianshu.io/upload_images/1940172-d09f57b0cc10290d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/300)
 ```objc
-Using [calendar reloadData] causes all data sources and styles to be reloaded for asynchronous loading.
+Using `[calendar reloadData]` causes all data sources and styles to be reloaded for asynchronous loading.
 ```
 ---
 ## <a id="FeedBack or Contact"></a>FeedBack or Contact

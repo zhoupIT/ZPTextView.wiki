@@ -1,3 +1,4 @@
+## <a name="Customize the appearance"></a>
 # FSCalendar provides two ways to customize the appearance:
 	• FSCalendarAppearance：used to customization of global appearance properties.
 	• FSCalendarDelegateAppearance：customization for a day’s appearance properties.

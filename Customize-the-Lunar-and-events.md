@@ -1,16 +1,16 @@
 # Customize the Lunar and events:
 	• Get Lunar, events, holidays, solar terms and other information, can be completed by NSCalendar and EventKit.
 # Appearance classification
-- [Text color](#Text color)
-- [Text](#Text)
-- [Background,frame,event bots](#Background,frame,event dots)
+- [1.The lunar calendar provider NSCalendar](#Lunar)
+- [2.EventKit, provider of events, solar terms and holidays](#EventKit)
+- [3.The Lunar script, the event displayed to the FSCalendar](#Display)
 - [Other properties](#Other properties)
 	- [Example](#Example)
 	- [Result](#Result)
 - [FeedBack or Contact](#FeedBack or Contact)
 	
 	
-## <a id="Text color"></a>1.The lunar calendar provider NSCalendar
+## <a id="Lunar"></a>1.The lunar calendar provider NSCalendar
 	•	Create the Lunar Calendar version of NSCalendar.
 ```objc
 @property (strong, nonatomic) NSCalendar *chineseCalendar;
@@ -35,7 +35,7 @@ NSString *lunarDayString = self.lunarChars[day-1];
 ```
 LunarDayString variable is the current corresponding lunar string, such as the first day, second day, thirty and so on.
 
-## <a id="Text"></a>2.EventKit, provider of events, solar terms and holidays
+## <a id="EventKit"></a>2.EventKit, provider of events, solar terms and holidays
 EventKit can be read through the system calendar built-in events, the need for calendar privileges, but to avoid the search and the introduction of three lunar frame of trouble.
 
 ```objc
@@ -66,7 +66,7 @@ Here eventList variable is the start date to end date startDate endDate all the 
 
 In the system calendar of the emulator environment, there is no subscription event such as lunar, holiday, etc. Please run it under the real machine.
 
-## <a id="Background,frame,event bots"></a>3.the Lunar script, the event displayed to the FSCalendar
+## <a id="Display"></a>3.The Lunar script, the event displayed to the FSCalendar
 Basic UI building please refer to the first Hello World.
 
 	•	to achieve -calendar: subtitleForDate:

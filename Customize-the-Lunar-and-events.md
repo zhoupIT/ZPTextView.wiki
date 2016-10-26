@@ -70,7 +70,7 @@ In the system calendar of the emulator environment, there is no subscription eve
 Basic UI building please refer to the first Hello World.
 
 	•	to achieve -calendar: subtitleForDate:
-Set the subtitle for the corresponding date, the return value can be any NSString object.
+### Set the subtitle for the corresponding date, the return value can be any NSString object.
 	
 ```objc
 - (NSString *)calendar:(FSCalendar *)calendar subtitleForDate:(NSDate *)date
@@ -94,7 +94,7 @@ Set the subtitle for the corresponding date, the return value can be any NSStrin
 ####Result:
 ![](http://upload-images.jianshu.io/upload_images/1940172-222635b88cbdace0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/300)
 
-To customize the date text, implement -calendar: titleForDate:. For example let the text of the day show today.
+### To customize the date text, implement -calendar: titleForDate:. For example let the text of the day show today.
 ```objc
 @property (strong, nonatomic) NSCalendar * gregorianCalendar;
 ```
@@ -115,7 +115,7 @@ self.gregorianCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifier
 
 
 
-	• add event dots, to achieve-calendar: numberOfEventsForDate:
+### add event dots, to achieve-calendar: numberOfEventsForDate:
 	
 ```objc
 - (NSInteger)calendar:(FSCalendar *)calendar numberOfEventsForDate:(NSDate *)date

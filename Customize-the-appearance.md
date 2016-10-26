@@ -4,7 +4,7 @@
 # Appearance classification
 - [Text color](#Text color)
 - [Text](#Text)
-- [Background,frame,event bots](#Background,frame,event bots)
+- [Background,frame,event bots](#Background,frame,event dots)
 - [Other properties](#Other properties)
 	- [Example](#Example)
 	- [Result](#Result)

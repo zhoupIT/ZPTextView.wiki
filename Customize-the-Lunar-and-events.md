@@ -51,8 +51,8 @@ __weak typeof(self) weakSelf = self;
 EKEventStore *store = [[EKEventStore alloc] init];
 [store requestAccessToEntityType:EKEntityTypeEvent completion:^(BOOL granted, NSError *error) {
     if(granted) {
-        NSDate *startDate = self.minimumDate; // 开始日期
-        NSDate *endDate = self.maximumDate; // 截止日期
+        NSDate *startDate = self.minimumDate; // start date
+        NSDate *endDate = self.maximumDate; // expiration date
         NSPredicate *fetchCalendarEvents = [store predicateForEventsWithStartDate:startDate endDate:endDate calendars:nil];
         NSArray<EKEvent *> *eventList = [store eventsMatchingPredicate:fetchCalendarEvents];
         NSArray<EKEvent *> *events = [eventList filteredArrayUsingPredicate:[NSPredicate predicateWithBlock:^BOOL(EKEvent * _Nullable event, NSDictionary<NSString *,id> * _Nullable bindings) {
@@ -107,7 +107,7 @@ self.gregorianCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifier
 - (NSString *)calendar:(FSCalendar *)calendar titleForDate:(NSDate *)date
 {
     if ([self.gregorianCalendar isDateInToday:date]) {
-        return @"今天";
+        return @"today";
     }
     return nil;
 }

@@ -10,7 +10,7 @@
 - [FeedBack or Contact](#FeedBack or Contact)
 	
 	
-## <a id="Lunar"></a>1.The lunar calendar provider NSCalendar
+## <a name="Lunar"></a>1.The lunar calendar provider NSCalendar
 	•	Create the Lunar Calendar version of NSCalendar.
 ```objc
 @property (strong, nonatomic) NSCalendar *chineseCalendar;
@@ -35,7 +35,7 @@ NSString *lunarDayString = self.lunarChars[day-1];
 ```
 LunarDayString variable is the current corresponding lunar string, such as the first day, second day, thirty and so on.
 
-## <a id="EventKit"></a>2.EventKit, provider of events, solar terms and holidays
+## <a name ="EventKit"></a>2.EventKit, provider of events, solar terms and holidays
 EventKit can be read through the system calendar built-in events, the need for calendar privileges, but to avoid the search and the introduction of three lunar frame of trouble.
 
 ```objc
@@ -70,7 +70,7 @@ In the system calendar of the emulator environment, there is no subscription eve
 Basic UI building please refer to the first `Hello World`.
 
 	•	to achieve `-calendar: subtitleForDate`:
-### <a id="Set the subtitle for the corresponding date"></a>Set the subtitle for the corresponding date, the return value can be any NSString object.
+### <a name ="Set the subtitle for the corresponding date"></a>Set the subtitle for the corresponding date, the return value can be any NSString object.
 	
 ```objc
 - (NSString *)calendar:(FSCalendar *)calendar subtitleForDate:(NSDate *)date
@@ -94,7 +94,7 @@ Basic UI building please refer to the first `Hello World`.
 ####Result:
 ![](http://upload-images.jianshu.io/upload_images/1940172-222635b88cbdace0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/300)
 
-### <a id="To customize the date text"></a>To customize the date text, implement `-calendar: titleForDate:`. For example let the text of the day show today.
+### <a name="To customize the date text"></a>To customize the date text, implement `-calendar: titleForDate:`. For example let the text of the day show today.
 ```objc
 @property (strong, nonatomic) NSCalendar * gregorianCalendar;
 ```
@@ -115,7 +115,7 @@ self.gregorianCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifier
 
 
 
-### <a id="Add event dots"></a>Add event dots, to achieve  `-calendar: numberOfEventsForDate`:
+### <a name="Add event dots"></a>Add event dots, to achieve  `-calendar: numberOfEventsForDate`:
 	
 ```objc
 - (NSInteger)calendar:(FSCalendar *)calendar numberOfEventsForDate:(NSDate *)date
@@ -134,6 +134,6 @@ self.gregorianCalendar = [NSCalendar calendarWithIdentifier:NSCalendarIdentifier
 Using `[calendar reloadData]` causes all data sources and styles to be reloaded for asynchronous loading.
 ```
 ---
-## <a id="FeedBack or Contact"></a>FeedBack or Contact
+## <a name="FeedBack or Contact"></a>FeedBack or Contact
 * weibo:[@WenChaoD](http://weibo.com/WenchaoD)
 * Twitter:[@WenChaoD](https://twitter.com/WenchaoD)

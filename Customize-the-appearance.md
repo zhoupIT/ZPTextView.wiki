@@ -11,19 +11,19 @@
 - [FeedBack or Contact](#FeedBack or Contact)
 	
 	
-## <a id="Text color"></a>Text color
+## <a name="Text color"></a>Text color
 	•	FSCalendarAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-48542e375491101a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 	• FSCalendarDelegateAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-eb3fbbf74af7c75e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-## <a id="Text"></a>Text
+## <a name="Text"></a>Text
 ![](http://upload-images.jianshu.io/upload_images/1940172-114843e416a689f7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 The font size in the cell is auto-adapted by default,and you need to turn off auto-negotiation first. Otherwise the font size will not change.
 ```objc
 calendar.appearance.adjustsFontSizeToFitContentSize = NO; // turn off auto-negotiation
 ```
-## <a id="Background,frame,event bots"></a>Background,frame,event bots
+## <a name="Background,frame,event bots"></a>Background,frame,event bots
 	•	FSCalendarAppearance
 ![](http://upload-images.jianshu.io/upload_images/1940172-137d68e6bf6e3000.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
@@ -34,12 +34,12 @@ calendar.appearance.adjustsFontSizeToFitContentSize = NO; // turn off auto-negot
 // 1.0=circle，0.0=square，0.0-1.0=angle
 @property (assign, nonatomic) CGFloat borderRadius;
 ```
-#### <a id="Example"></a>Example:
+#### <a name="Example"></a>Example:
 ```
 calendar.appearance.borderRadius = 0; // set the square cell
 ```
 `Or the way to achieve FSCalendarDelegateAppearance-calendar:appearance:borderRadiusForDate`
-#### <a id="Result"></a>Result：
+#### <a name="Result"></a>Result：
 ![](http://upload-images.jianshu.io/upload_images/1940172-1d0782c1350895dd.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
 ```objc
 @property (assign, nonatomic) FSCalendarCaseOptions caseOptions;
@@ -88,6 +88,6 @@ calendar.appearance.headerMinimumDissolvedAlpha = 0;
 ####Result:
 ![](http://upload-images.jianshu.io/upload_images/1940172-c6c008b20602f0c5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/320)
 ---
-## <a id="FeedBack or Contact"></a>FeedBack or Contact
+## <a name="FeedBack or Contact"></a>FeedBack or Contact
 * weibo:[@WenChaoD](http://weibo.com/WenchaoD)
 * Twitter:[@WenChaoD](https://twitter.com/WenchaoD)
